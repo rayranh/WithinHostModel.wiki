@@ -1,0 +1,1 @@
+Used this code to illustrate how without delay, it is not a great fit. [Model Example - Bad fit](https://github.com/rayranh/WithinHostModel/commit/6eaa8b16cec22c352b6ed4b9dc9ef5c9469a483b)
